@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+test_module.access_module_property,access_module_property,test_module.model_module_property,base.group_user,1,0,0,0
+test_module.access_module_property_manager,access_module_property_manager,test_module.model_module_property,test_module.module_manager,1,1,1,1

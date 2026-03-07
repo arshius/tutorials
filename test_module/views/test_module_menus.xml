@@ -1,0 +1,7 @@
+<odoo>
+    <menuitem id="root_level" name="Test Module">
+        <menuitem id="second_level" name="Test Module 1">
+            <menuitem id="third_level" name="Test Module 2" action="test_action" />
+        </menuitem>
+    </menuitem>
+</odoo>

@@ -1,0 +1,20 @@
+<odoo>
+    <record id="test_list_view" model="ir.ui.view">
+        <field name="name">Test View</field>
+        <field name="model">module.property</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="t_char" />
+                <field name="t_int" />
+                <field name="t_date" />
+                <field name="t_datetime" />
+            </list>     
+        </field>
+    </record>
+    <record id="test_action" model="ir.actions.act_window">
+        <field name="name">Test Module 3</field>
+        <field name="res_model">module.property</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="view_id" ref="test_list_view" />
+    </record>
+</odoo>

@@ -1,0 +1,12 @@
+<odoo>
+    <data>
+        <record id="module_1" model="module.property">
+            <field name="t_char">Char #1</field>
+            <field name="t_int">1000</field>
+        </record>
+        <record id="module_2" model="module.property">
+            <field name="t_int">1150</field>
+            <field name="t_bool">False</field>
+        </record>
+    </data>
+</odoo>
